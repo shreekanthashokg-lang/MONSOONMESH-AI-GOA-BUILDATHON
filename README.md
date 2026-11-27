@@ -125,7 +125,7 @@ We aim to move drainage management from isolated incident reporting towards evid
 
 ### Proposed Evaluation Metrics
 
-We will evaluate the system using:
+WE WILL EVALUATE THE SYSTEM USIGN :
 
 1. AI obstruction detection precision.
 2. Citizen report verification time.
