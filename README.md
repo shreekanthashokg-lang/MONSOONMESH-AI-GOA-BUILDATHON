@@ -221,7 +221,7 @@ The system:
 
 ---
 
-## 🌍 8. Future Scope & Scalability
+## 🌍 8.FUTURE SCOPE & SCALABILITY 
 
 ### Phase 1 – Hackathon MVP
 Develop the core reporting, image analysis, weather intelligence, mapping and maintenance workflow.
