@@ -287,7 +287,7 @@ We would start small and scale with evidence. Phase one is the hackathon MVP. Ph
 
 ## 🏆 Our Vision
 
-We believe AI should not only predict problems but also help people take meaningful preventive action.
+WW BELIEVE AI SHOULD NOT ONLY PREDICT PROBLEMS BUT ALSO HELP PEOPLE TAKE MEANINGFUL PREVENTIVE ACTION. 
 
 **MONSOONMESH AI – Making Urban Drainage Smarter, Safer and More Proactive.**
 
