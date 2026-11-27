@@ -194,7 +194,7 @@ These are proposed evaluation metrics, not claimed achieved results.
 
 ### Minimum Viable Product (MVP)
 
-Our priority is to deliver one complete working demonstration:
+OUR PRIORITY IS TO DELIVER ONE COMPLETE WORKING DEMONSTRATION:
 
 Citizen Report → AI Drain Analysis → Rainfall Context → Risk Prioritization → Maintenance Approval → Repair Verification.
 
