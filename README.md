@@ -62,7 +62,7 @@ Drainage systems can become obstructed by plastic waste, garbage, silt and poor 
 
 MONSOONMESH AI creates an intelligent workflow connecting citizens, AI analysis and municipal maintenance teams.
 
-### Six Core Intelligence Modules
+### SIX CORE INTELLIGENCE MODULES 
 
 | Module | Function |
 |---|---|
