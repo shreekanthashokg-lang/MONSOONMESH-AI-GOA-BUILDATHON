@@ -204,7 +204,7 @@ Voice input, multilingual interface and work-order export are optional enhanceme
 
 ## 🎬 7. Live Demonstration Scenario
 
-A resident identifies a drainage blockage and submits a photograph with its location.
+A RESIDENT IDENTIFIES A DRAINAGE identifies a drainage blockage and submits a photograph with its location.
 
 The system:
 
