@@ -238,7 +238,7 @@ Explore partnerships with municipal authorities and maintenance teams.
 ### Phase 5 – Expansion
 Adapt and validate the platform for other cities using local drainage and weather data.
 
-### Future AI Enhancements
+### FUTURE AI ENHANCEMENTS
 
 - Edge AI-based drainage monitoring.
 - IoT water-level sensors.
