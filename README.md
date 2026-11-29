@@ -202,7 +202,7 @@ Voice input, multilingual interface and work-order export are optional enhanceme
 
 ---
 
-## 🎬 7. Live Demonstration Scenario
+## 🎬 7. LIVE DEMONSTRATION SCENARIO 
 
 A RESIDENT IDENTIFIES A DRAINAGE identifies a drainage blockage and submits a photograph with its location.
 
