@@ -138,7 +138,7 @@ THESE ARE PROPOSED EVALUATION METRICS, NOT CLIAMED ACHIEVED RESULTS.
 
 ---
 
-## 🧠 5. Proposed Technology Stack
+## 🧠 5. PROPOSED TECHNOLOGY STACK 
 
 | Layer | Technology |
 |---|---|
