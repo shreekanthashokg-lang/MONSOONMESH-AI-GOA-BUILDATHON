@@ -87,7 +87,7 @@ MONSOONMESH AI creates an intelligent workflow connecting citizens, AI analysis 
 
 ## 🚀 3. Innovation & Uniqueness
 
-Our innovation is the combination of multiple intelligence capabilities into one preventive maintenance workflow.
+OUR INNOVAION IS THE COMBINATION OF MULTIPLE INTELLIGENCE CAPABILITIES INTO ONE PREVENTIVE MAINTENANCE WORKFLOW.
 
 ### Key Innovations
 
