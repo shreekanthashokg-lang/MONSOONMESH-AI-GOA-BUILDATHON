@@ -41,7 +41,7 @@ Our vision is to transform traditional reactive drainage management into evidenc
 
 ## 🚨 1. Problem Statement
 
-Urban flooding and waterlogging are recurring challenges in many Indian cities.
+URBAN FLOODING AND WATERLOGGING ARE RECURRING CHALLENGES IN MANY INDIAN CITIES. 
 
 Drainage systems can become obstructed by plastic waste, garbage, silt and poor maintenance. During heavy rainfall, these obstructions can reduce drainage capacity and increase the possibility of waterlogging.
 
