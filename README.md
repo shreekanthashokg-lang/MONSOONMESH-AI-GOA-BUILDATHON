@@ -134,7 +134,7 @@ WE WILL EVALUATE THE SYSTEM USIGN :
 5. Repair verification rate.
 6. Correlation between experimental risk indicators and recorded incidents.
 
-These are proposed evaluation metrics, not claimed achieved results.
+THESE ARE PROPOSED EVALUATION METRICS, NOT CLIAMED ACHIEVED RESULTS.
 
 ---
 
