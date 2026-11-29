@@ -279,7 +279,7 @@ Our plan is designed to be realistic for 36 hours. Hours zero to four set up arc
 
 Here is the live demo scenario. A resident notices waste piled in a neighborhood drain and submits a photo with location, and optionally a voice note. Vision AI reads the visible obstruction and reports type and severity, flagged for human check. The system then checks for similar nearby reports and pulls the rainfall forecast. Transparent, experimental risk indicators produce a suggested priority with the reasons shown. A maintenance officer approves a task. After cleaning, a second photo is submitted and the AI helps verify the visible improvement, with a human confirming. The five panels are proposed mockups with sample data, not screenshots of a finished application. In the finale we will run this exact path live with test images.
 
-### SLIDE 8 – Future Scope & Conclusion
+### SLIDE 8 – FUTURE SCOPE & CONCLUSION 
 
 We would start small and scale with evidence. Phase one is the hackathon MVP. Phase two is a small monitored neighborhood pilot with volunteer reporters and local permission. Phase three is validation using verified drain observations, rainfall records and historical incidents; only then can we judge whether the risk indicators mean anything. Phase four is collaboration with local authorities and maintenance teams, and we claim no partnerships today. Phase five is expansion to other suitable cities, which needs local data and re-validation. Future possibilities such as edge AI cameras, sensors, digital twins and better flood models each require appropriate data, testing and partnerships. MonsoonMesh AI: identify the problem, understand the risk, prioritize prevention. Thank you.
 
