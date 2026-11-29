@@ -17,7 +17,7 @@
 
 ## 📌 Project Overview
 
-**MONSOONMESH AI** is a proposed multimodal AI-powered drainage intelligence platform designed to help identify potential urban waterlogging risks before heavy rainfall causes disruption.
+**MONSOONMESH AI** IS A PROPOSED MULTIMODAL AI-POWERED DRAINAGE INTELLIGENCE PLATFORM DESIGNED TO HELP  potential urban waterlogging risks before heavy rainfall causes disruption.
 
 The platform combines AI-based drain image analysis, multilingual citizen reporting, rainfall forecasting, geospatial intelligence, explainable risk prioritization, AI-assisted maintenance recommendations, and repair verification.
 
