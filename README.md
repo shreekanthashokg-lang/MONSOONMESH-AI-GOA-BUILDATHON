@@ -108,7 +108,7 @@ MONSOONMESH AI proposes a connected workflow that moves from:
 
 **REPORT → DETECT → ANALYZE → PRIORITIZE → MAINTAIN → VERIFY**
 
-We aim to move drainage management from isolated incident reporting towards evidence-driven preventive action.
+WW AIM TO MOVE DRAINAGE MANAGEMENT  from isolated incident reporting towards evidence-driven preventive action.
 
 ---
 
