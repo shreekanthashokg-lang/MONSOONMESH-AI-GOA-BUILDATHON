@@ -58,7 +58,7 @@ DRAINAGE SYSTEMS CAN BECOME OBSTRUTED BY PLASTIC WASTE, garbage, silt and poor m
 
 ---
 
-## 💡 2. Proposed Solution
+## 💡 2. PROPOSED SOLUTION
 
 MONSOONMESH AI creates an intelligent workflow connecting citizens, AI analysis and municipal maintenance teams.
 
