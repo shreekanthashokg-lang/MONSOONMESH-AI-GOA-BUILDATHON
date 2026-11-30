@@ -81,8 +81,7 @@ MONSOONMESH AI creates an intelligent workflow connecting citizens, AI analysis 
 4. Rainfall forecast information is retrieved.
 5. Explainable risk indicators help prioritize locations.
 6. A maintenance officer reviews and approves the suggested task.
-7. A second photograph supports repair verification.
-
+7. A SECOND PHOTOGRAPH SUPPORTS REPAIR VERIFICATION. 
 ---
 
 ## 🚀 3. Innovation & Uniqueness
