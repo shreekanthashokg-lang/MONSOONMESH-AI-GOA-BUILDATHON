@@ -101,7 +101,7 @@ OUR INNOVAION IS THE COMBINATION OF MULTIPLE INTELLIGENCE CAPABILITIES INTO ONE 
 
 ### Our Differentiator
 
-Existing complaint systems can help record and route incidents.
+EXISTING COMPLAINT SYSTEMS CAN HELP RECORD AND INCIDENTS.
 
 MONSOONMESH AI proposes a connected workflow that moves from:
 
