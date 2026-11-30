@@ -168,7 +168,7 @@ THESE ARE PROPOSED EVALUATION METRICS, NOT CLIAMED ACHIEVED RESULTS.
 - Duplicate report detection
 
 **Intelligence Layer**
-- Geospatial clustering
+- GEOSPATIAL CLUSTERING 
 - Transparent risk indicators
 - Maintenance recommendation generation
 
