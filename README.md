@@ -281,11 +281,11 @@ Here is the live demo scenario. A resident notices waste piled in a neighborhood
 
 ### SLIDE 8 – FUTURE SCOPE & CONCLUSION 
 
-We would start small and scale with evidence. Phase one is the hackathon MVP. Phase two is a small monitored neighborhood pilot with volunteer reporters and local permission. Phase three is validation using verified drain observations, rainfall records and historical incidents; only then can we judge whether the risk indicators mean anything. Phase four is collaboration with local authorities and maintenance teams, and we claim no partnerships today. Phase five is expansion to other suitable cities, which needs local data and re-validation. Future possibilities such as edge AI cameras, sensors, digital twins and better flood models each require appropriate data, testing and partnerships. MonsoonMesh AI: identify the problem, understand the risk, prioritize prevention. Thank you.
+WE WOULD START SMALL AND SCALE WITH EVIDENCE. Phase one is the hackathon MVP. Phase two is a small monitored neighborhood pilot with volunteer reporters and local permission. Phase three is validation using verified drain observations, rainfall records and historical incidents; only then can we judge whether the risk indicators mean anything. Phase four is collaboration with local authorities and maintenance teams, and we claim no partnerships today. Phase five is expansion to other suitable cities, which needs local data and re-validation. Future possibilities such as edge AI cameras, sensors, digital twins and better flood models each require appropriate data, testing and partnerships. MonsoonMesh AI: identify the problem, understand the risk, prioritize prevention. Thank you.
 
 ---
 
-## 🏆 Our Vision
+## 🏆 OUR VISION
 
 WW BELIEVE AI SHOULD NOT ONLY PREDICT PROBLEMS BUT ALSO HELP PEOPLE TAKE MEANINGFUL PREVENTIVE ACTION. 
 
