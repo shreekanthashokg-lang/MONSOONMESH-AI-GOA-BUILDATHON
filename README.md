@@ -73,7 +73,7 @@ MONSOONMESH AI creates an intelligent workflow connecting citizens, AI analysis 
 | AI Maintenance Agent | Generates explainable maintenance recommendations |
 | Repair Verification | Compares before-and-after maintenance photographs |
 
-### How It Works
+### COMPLETE WORKING PROCESS
 
 1. Citizen submits a drain photograph, location and description.
 2. AI analyzes visible blockage and obstruction severity.
