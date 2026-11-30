@@ -155,9 +155,9 @@ THESE ARE PROPOSED EVALUATION METRICS, NOT CLIAMED ACHIEVED RESULTS.
 ### AI Architecture
 
 **Input Layer**
-- Drain photographs
-- Citizen text reports
-- Voice reports
+- DRAIN PHOTOGRAPHS 
+- CITIZEN TEXT REPORTS 
+- VOICE REPORTS 
 - GPS coordinates
 - Rainfall forecasts
 
