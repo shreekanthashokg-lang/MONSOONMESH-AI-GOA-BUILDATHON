@@ -47,7 +47,7 @@ DRAINAGE SYSTEMS CAN BECOME OBSTRUTED BY PLASTIC WASTE, garbage, silt and poor m
 
 ### Major Challenges
 
-- Blocked drains are often identified too late.
+- BLOCKED DRAINS ARE OFTEN IDENTIFIED TOO LATE. 
 - Citizens submit complaints through fragmented channels.
 - Drainage photographs and reports are not systematically analyzed.
 - Maintenance teams lack a unified prioritization mechanism.
