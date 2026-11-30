@@ -180,7 +180,7 @@ THESE ARE PROPOSED EVALUATION METRICS, NOT CLIAMED ACHIEVED RESULTS.
 
 ---
 
-## 🛠️ 6. Implementation Plan – 36 Hours
+## 🛠️ 6. IMPLEMENTATION PLAN  – 36 Hours
 
 | Timeline | Development Activity |
 |---|---|
@@ -262,7 +262,7 @@ MonsoonMesh AI turns scattered drainage evidence into a prioritized maintenance 
 
 This is our key slide. Existing approaches are valuable. Complaint portals log and route issues. Flood-mapping platforms such as MIT’s RiskMap India, active from 2016 to 2019, gather confirmed flood reports from social media onto a public map during events. We are not saying they lack value. What we propose is a different combination and workflow: detect visible drain obstruction from photos, analyze it, prioritize with transparent indicators that include rainfall forecast context, let a human act, and then verify the repair with a second photo. The six differentiators are multimodal evidence analysis, clustering of reports, drain condition combined with rainfall context, an explainable risk engine, an AI-assisted maintenance workflow and before-and-after verification. Our statement: we aim to move drainage management from isolated incident reporting towards evidence-driven preventive action.
 
-### SLIDE 4 – Target Users & Expected Impact
+### SLIDE 4 – TARGET USERS & EXPECTED IMPACT 
 
 Our users are municipal authorities, disaster management teams, residents, sanitation and maintenance crews, local businesses and flood-vulnerable communities. For each group we name the problem we target, how the platform helps and the benefit we expect. These problems are hypotheses that we would confirm with stakeholders. The intended outcomes are earlier identification of obstruction, better prioritization, more organized reporting, fewer duplicate reports, verified repairs and better preparedness. We are careful not to invent improvement percentages. Instead we propose six measurable evaluation targets: detection precision, report verification time, duplicate identification rate, maintenance completion rate, repair verification rate, and how well the risk indicators line up with recorded incidents. These are targets to measure, not results we have achieved.
 
