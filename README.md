@@ -21,7 +21,7 @@
 
 The platform combines AI-based drain image analysis, multilingual citizen reporting, rainfall forecasting, geospatial intelligence, explainable risk prioritization, AI-assisted maintenance recommendations, and repair verification.
 
-Our vision is to transform traditional reactive drainage management into evidence-driven preventive maintenance.
+OUR VISION IS TO TRANSFORM TRADITIONAL reactive drainage management into evidence-driven preventive maintenance.
 
 ### 🎯 Our Mission
 
