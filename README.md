@@ -3,7 +3,7 @@
 ### Predictive Urban Flood Prevention & Drainage Intelligence
 
 <p align="center">
-  <strong>AI-Powered Intelligence for Smarter Drainage Management and Urban Flood Prevention</strong>
+  <strong>AI-POWERED INTELLIGENCE FOR SMARTER  Drainage Management and Urban Flood Prevention</strong>
 </p>
 
 <p align="center">
