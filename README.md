@@ -205,10 +205,10 @@ Voice input, multilingual interface and work-order export are optional enhanceme
 
 A RESIDENT IDENTIFIES A DRAINAGE identifies a drainage blockage and submits a photograph with its location.
 
-The system:
+THE SYSTEM :
 
-1. Analyzes the photograph using vision AI.
-2. Identifies visible waste or obstruction.
+1. ANALYZES THE PHOTOGRAPH USING VISION AI.
+2. IDENTIFIES VISIBLE WASTE OR OBSTRUCTION. 
 3. Checks for similar nearby reports.
 4. Retrieves rainfall forecast information.
 5. Calculates transparent experimental risk indicators.
