@@ -122,7 +122,7 @@ WW AIM TO MOVE DRAINAGE MANAGEMENT  from isolated incident reporting towards evi
 | Local Businesses | Better awareness of waterlogging risks |
 | Vulnerable Communities | More proactive drainage monitoring |
 
-### Proposed Evaluation Metrics
+### PROPOSED EVALUATION METRICS
 
 WE WILL EVALUATE THE SYSTEM USIGN :
 
