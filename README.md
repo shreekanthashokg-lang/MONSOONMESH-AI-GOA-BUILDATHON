@@ -228,13 +228,13 @@ Develop the core reporting, image analysis, weather intelligence, mapping and ma
 ### Phase 2 – Local Pilot
 Conduct a monitored neighborhood pilot with appropriate permissions.
 
-### Phase 3 – Validation
+### Phase 3 – VALIDATION 
 Validate model performance and risk indicators using verified drainage observations, rainfall records and historical incidents.
 
 ### Phase 4 – Municipal Collaboration
 Explore partnerships with municipal authorities and maintenance teams.
 
-### Phase 5 – Expansion
+### Phase 5 – EXPLANATION 
 Adapt and validate the platform for other cities using local drainage and weather data.
 
 ### FUTURE AI ENHANCEMENTS
