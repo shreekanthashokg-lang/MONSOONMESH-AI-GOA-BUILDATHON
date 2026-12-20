@@ -45,7 +45,7 @@ URBAN FLOODING AND WATERLOGGING ARE RECURRING CHALLENGES IN MANY INDIAN CITIES.
 
 DRAINAGE SYSTEMS CAN BECOME OBSTRUTED BY PLASTIC WASTE, garbage, silt and poor maintenance. During heavy rainfall, these obstructions can reduce drainage capacity and increase the possibility of waterlogging.
 
-### Major Challenges
+### MAJOR CHALLENGES
 
 - BLOCKED DRAINS ARE OFTEN IDENTIFIED TOO LATE. 
 - Citizens submit complaints through fragmented channels.
