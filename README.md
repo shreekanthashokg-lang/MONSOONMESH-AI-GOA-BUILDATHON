@@ -99,7 +99,7 @@ OUR INNOVAION IS THE COMBINATION OF MULTIPLE INTELLIGENCE CAPABILITIES INTO ONE 
 - Before-and-after image-based repair verification.
 - Audit records for AI outputs and human approvals.
 
-### Our Differentiator
+### OUR DIFFERENTIATOR 
 
 EXISTING COMPLAINT SYSTEMS CAN HELP RECORD AND INCIDENTS.
 
