@@ -23,7 +23,7 @@ The platform combines AI-based drain image analysis, multilingual citizen report
 
 OUR VISION IS TO TRANSFORM TRADITIONAL reactive drainage management into evidence-driven preventive maintenance.
 
-### 🎯 Our Mission
+### 🎯 OUR MISSION 
 
 **Identify the problem. Understand the risk. Prioritize prevention.**
 
@@ -31,7 +31,7 @@ OUR VISION IS TO TRANSFORM TRADITIONAL reactive drainage management into evidenc
 
 ## 📥 PRESENTATION PROJECT
 
-### Official Goa Buildathon 2027 – Round 1 Submission
+### OFFICIAL Goa Buildathon 2027 – Round 1 Submission
 
 📊 **[DOWNLOAD MONSOONMESH AI PRESENTATION (PPTX)](./MONSOONMESH_AI_Goa_Buildathon_2027_Round_1_Submission.pptx)**
 
